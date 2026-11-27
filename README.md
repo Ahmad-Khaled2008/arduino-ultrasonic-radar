@@ -6,6 +6,11 @@ A real-time ultrasonic radar built with an Arduino, an HC-SR04 ultrasonic sensor
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Arduino](https://img.shields.io/badge/Arduino-UNO-blue)
 
+
+<img width="720" height="813" alt="WhatsApp Image 2026-11-27 at 11 10 44 PM" src="https://github.com/user-attachments/assets/ab4b9f82-a406-4bd8-a830-d61d79f1c961" />
+
+
+
 ## Features
 
 - 15° to 165° servo sweep
